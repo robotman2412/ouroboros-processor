@@ -1,0 +1,97 @@
+$date
+   Wed Oct 22 21:27:53 2025
+$end
+
+$version
+  2023.2
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module sim_test $end
+$var reg 1 ! clk $end
+$var reg 1 " thingimajig $end
+$scope begin Block15_1 $end
+$var integer 32 # i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+x!
+x"
+b0 #
+$end
+
+#100000
+1!
+
+#200000
+0!
+b1 #
+
+#300000
+1!
+
+#400000
+0!
+b10 #
+
+#500000
+1!
+
+#600000
+0!
+b11 #
+
+#700000
+1!
+
+#800000
+0!
+b100 #
+
+#900000
+1!
+
+#1000000
+0!
+b101 #
+
+#1100000
+1!
+
+#1200000
+0!
+b110 #
+
+#1300000
+1!
+
+#1400000
+0!
+b111 #
+
+#1500000
+1!
+
+#1600000
+0!
+b1000 #
+
+#1700000
+1!
+
+#1800000
+0!
+b1001 #
+
+#1900000
+1!
+
+#2000000
+0!
+b1010 #
