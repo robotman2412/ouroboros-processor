@@ -1,5 +1,2 @@
-*.log
-*.pb
-*.jou
-xsim.dir
+obj_dir
 build

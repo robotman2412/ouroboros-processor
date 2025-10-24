@@ -8,13 +8,15 @@
 
 
 /*
-    Ouroboros barrel processor.
+    The ouroboros barrel processor.
 */
-module ob_cpu#(
-    parameter entrypoint    = 32'h1000_0000,
-    parameter has_m         = 0,
-    parameter has_a         = 0,
-    parameter has_c         = 0
+module ouroboros_processor#(
+    // Program counter value at reset.
+    parameter entry     = 32'h1000_0000,
+    // Number of HARTs.
+    parameter n_hart    = -1,
+    // Number of address bits.
+    parameter alen      = 32
 )(
     // CPU clock.
     input  wire     clk,

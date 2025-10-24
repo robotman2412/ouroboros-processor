@@ -27,6 +27,8 @@ interface ob_mem_bus#(
     logic[dlen-1:0] wdata;
     // MEM -> CPU: Read data.
     logic[dlen-1:0] rdata;
+    // MEM -> CPU: Transfer aborted (CPU must retry transfer).
+    logic           abort;
     
     // Directions from CPU perspective.
     modport CPU (output re, we, addr, asize, wdata, input rdata);
